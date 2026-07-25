@@ -1,0 +1,14 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "imagedelivery.net" }, // Cloudflare Images
+      { protocol: "https", hostname: "*.supabase.co" },
+    ],
+  },
+  experimental: {
+    serverActions: { bodySizeLimit: "5mb" },
+  },
+};
+
+export default nextConfig;
